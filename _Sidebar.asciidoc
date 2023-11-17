@@ -1,7 +1,7 @@
 .Main 1
 [%collapsible]
 ====
-. hi
+. link:./Random-Page-1[hi]
 ====
 
 .Main 2
