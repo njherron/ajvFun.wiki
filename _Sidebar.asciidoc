@@ -7,5 +7,5 @@
 .Main 2
 [%collapsible]
 ====
-1. hello
+- hello
 ====
